@@ -1,21 +1,21 @@
 const express = require("express");
-const authRoutes = require("./routes/auth");
-const productRoutes = require("./routes/products");
+const path = require("path");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// body parser embutido no Express a partir da 4.16
-app.use(express.json());
+// Caminho para a pasta do frontend (projeto PetLove)
+const frontendPath = path.join(__dirname, "..", "..", "senai_projeto_site_pets-main");
 
-// rotas
-app.use("/auth", authRoutes);
-app.use("/products", productRoutes);
+// Serve todos os arquivos estáticos do frontend (HTML, CSS, JS, imagens)
+app.use(express.static(frontendPath));
 
-app.get("/", (req, res) => {
-  res.send("API de loja rodando");
+// Garante que qualquer rota desconhecida retorna o index.html
+app.get("*", (req, res) => {
+  res.sendFile(path.join(frontendPath, "index.html"));
 });
 
 app.listen(PORT, () => {
-  console.log(`Servidor iniciado na porta ${PORT}`);
+  console.log(`Servidor rodando em http://localhost:${PORT}`);
+  console.log(`Servindo os arquivos de: ${frontendPath}`);
 });
