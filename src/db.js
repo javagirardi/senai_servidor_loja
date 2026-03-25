@@ -86,41 +86,41 @@ db.serialize(() => {
           {
             nome: "Rex",
             tipo: "Cachorro",
-            raca: "Labrador",
+            raca: "Fox Paulistinha",
             idade: "2 anos",
             sexo: "Macho",
-            porte: "Grande",
-            cor: "Dourado",
+            porte: "Médio",
+            cor: "Tricolor",
             descricao:
               "Rex é um cachorro muito carinhoso e adora brincar. Perfeito para famílias com crianças.",
             imagem:
-              "https://images.unsplash.com/photo-1552053831-71594a27632d?w=400",
+              "https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=400",
           },
           {
             nome: "Mia",
             tipo: "Gato",
-            raca: "Siamês",
+            raca: "Angorá",
             idade: "1 ano",
             sexo: "Fêmea",
             porte: "Pequeno",
-            cor: "Bege e Marrom",
+            cor: "Bege e Branco",
             descricao:
               "Mia é uma gatinha elegante e curiosa. Adora explorar e é muito afetuosa com sua família.",
             imagem:
-              "https://images.unsplash.com/photo-1574158622682-e40e69881006?w=400",
+              "https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?w=400",
           },
           {
             nome: "Bolt",
             tipo: "Cachorro",
-            raca: "Border Collie",
+            raca: "Pastor Belga",
             idade: "3 anos",
             sexo: "Macho",
-            porte: "Médio",
-            cor: "Preto e Branco",
+            porte: "Grande",
+            cor: "Preto e Caramelo",
             descricao:
               "Bolt é extremamente inteligente e energético. Ideal para quem tem espaço e adora atividades ao ar livre.",
             imagem:
-              "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400",
+              "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?w=400",
           },
           {
             nome: "Luna",
@@ -129,37 +129,37 @@ db.serialize(() => {
             idade: "2 anos",
             sexo: "Fêmea",
             porte: "Médio",
-            cor: "Branco",
+            cor: "Cinza",
             descricao:
               "Luna é uma gata tranquila e elegante. Ama momentos de carinho e ambientes calmos.",
             imagem:
-              "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=400",
+              "https://images.unsplash.com/photo-1548247416-ec66f4900b2e?w=400",
           },
           {
             nome: "Max",
             tipo: "Cachorro",
-            raca: "Golden Retriever",
-            idade: "1 ano",
+            raca: "Border Collie",
+            idade: "4 meses",
             sexo: "Macho",
-            porte: "Grande",
-            cor: "Dourado",
+            porte: "pequeno",
+            cor: "Tricolor",
             descricao:
               "Max é um filhote dócil e brincalhão. Ótimo companheiro para toda a família, especialmente crianças.",
             imagem:
-              "https://images.unsplash.com/photo-1633722715463-d30f4f325e24?w=400",
+              "https://images.unsplash.com/photo-1601979031925-424e53b6caaa?w=400",
           },
           {
             nome: "Mel",
             tipo: "Cachorro",
             raca: "Vira-lata",
-            idade: "4 anos",
+            idade: "1 ano",
             sexo: "Fêmea",
-            porte: "Médio",
+            porte: "Pequena",
             cor: "Caramelo",
             descricao:
               "Mel é uma cachorra dócil e fiel. Foi resgatada da rua e busca um lar cheio de amor.",
             imagem:
-              "https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400",
+              "https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?w=400",
           },
           {
             nome: "Thor",
@@ -172,7 +172,7 @@ db.serialize(() => {
             descricao:
               "Thor é leal e protetor. Apesar do porte, é muito carinhoso com sua família e adora crianças.",
             imagem:
-              "https://images.unsplash.com/photo-1598133894008-61f7fdb8cc3a?w=400",
+              "https://images.unsplash.com/photo-1567752881298-894bb81f9379?w=400",
           },
           {
             nome: "Nina",
@@ -181,16 +181,16 @@ db.serialize(() => {
             idade: "2 anos",
             sexo: "Fêmea",
             porte: "Pequeno",
-            cor: "Laranja",
+            cor: "Cinza e Preto",
             descricao:
               "Nina é uma gatinha superativa e carinhosa. Adora brincar e ronronar no colo.",
             imagem:
-              "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=400",
+              "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?w=400",
           },
           {
             nome: "Bob",
             tipo: "Cachorro",
-            raca: "Beagle",
+            raca: "Pastor Alemão",
             idade: "2 anos",
             sexo: "Macho",
             porte: "Médio",
@@ -198,7 +198,7 @@ db.serialize(() => {
             descricao:
               "Bob é curioso, alegre e adora farejar tudo. Precisa de espaço para brincar e explorar.",
             imagem:
-              "https://images.unsplash.com/photo-1505628346881-b72b27e84530?w=400",
+              "https://images.unsplash.com/photo-1553882809-a4f57e59501d?w=400",
           },
           {
             nome: "Nala",
@@ -207,11 +207,11 @@ db.serialize(() => {
             idade: "3 anos",
             sexo: "Fêmea",
             porte: "Médio",
-            cor: "Cinza",
+            cor: "Cinza e Branco",
             descricao:
               "Nala é uma gata majestosa e tranquila. Muito inteligente, adora observar o movimento da casa.",
             imagem:
-              "https://images.unsplash.com/photo-1615789591457-74a63395c990?w=400",
+              "https://images.unsplash.com/photo-1574231164645-d6f0e8553590?w=400",
           },
         ];
 
